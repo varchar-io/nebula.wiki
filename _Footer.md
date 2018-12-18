@@ -1,2 +1,1 @@
-***
-_Nebula - fast, small, flexible, scalable and secure storage format_
+> _Nebula - fast, small, flexible, scalable and secure storage format_
